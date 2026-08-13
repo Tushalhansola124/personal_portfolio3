@@ -153,6 +153,7 @@ import resturant from "/resturant.png";
 import chatApp from "/chatApp.png";
 import class1 from "/class1.png";
 import crud from "/crud-mern.png";
+import muiscwebApp from "/musicweb.png";
 gsap.registerPlugin(ScrollTrigger);
 
 const Project = () => {
@@ -220,6 +221,26 @@ const Project = () => {
       tech: ["Next.Js", "Express.Js", "MongoDB"],
       featured: false,
       desc: "in this project inside when user create ,delete,getAll and edit student",
+    },
+       {
+       id: 7,
+      img: crud,
+      link: "https://frontend-mern-ivory.vercel.app/",
+      title: "Student form make using MERN Stack",
+      category: "fullstack",
+      tech: ["Next.Js", "Express.Js", "MongoDB"],
+      featured: false,
+      desc: "in this project inside when user create ,delete,getAll and edit student",
+    },
+      {
+       id: 8,
+      img: muiscwebApp,
+      link: "https://muisc-web-frontend.vercel.app/",
+      title: "Music Web App ",
+      category: "fullstack",
+      tech: ["Next.Js", "Express.Js", "MongoDB"],
+      featured: false,
+      desc: "A music web application where users can discover, search, stream, like, and manage their favorite songs, artists, and albums.",
     }
   ];
 

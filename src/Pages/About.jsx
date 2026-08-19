@@ -241,10 +241,13 @@ const About = () => {
                 <div className="space-y-10">
                   <div className="border-l-2 border-cyan-400 pl-8 space-y-12">
                     {[
-                      { year: "2023", text: "Started learning web development" },
-                      { year: "2024", text: "Built first major projects with React & GSAP" },
-                      { year: "2025", text: "Internship at Vaistra Technologies + Hackathon achievement" },
                       { year: "2026", text: "Currently working as Frontend Developer at Vaistra Technologies Pvt. Ltd." },
+                      { year: "2025", text: "Internship at Vaistra Technologies + Hackathon achievement" },
+                      { year: "2024", text: "Built first major projects with React & GSAP" },
+                      { year: "2023", text: "Started learning web development" },
+                     
+   
+                   
                     ].map((item, i) => (
                       <div key={i} className="relative">
                         <div className="absolute -left-[9px] " />
@@ -273,9 +276,11 @@ const About = () => {
               
               <div className="space-y-8">
                 {[
-                  { level: "10th", school: "Shri O.N. Modha School", score: "40.43%" },
-                  { level: "12th", school: "Shri Bhavshji High School", score: "63%" },
-                  { level: "BCA", school: "Shri V J Modha College (BKNMU)", score: "Pursuing" },
+                    { level: "BCA", school: "Shri V J Modha College (BKNMU)", score: "Pursuing" },
+                     { level: "12th", school: "Shri Bhavshji High School", score: "63%" },
+                    { level: "10th", school: "Shri O.N. Modha School", score: "40.43%" },
+                 
+                
                 ].map((edu, i) => (
                   <div key={i} className="flex gap-6 items-start bg-gray-900/60 p-6 rounded-2xl border border-gray-800 hover:border-cyan-500/30 transition-all">
                     <div className="text-5xl opacity-20">🎓</div>

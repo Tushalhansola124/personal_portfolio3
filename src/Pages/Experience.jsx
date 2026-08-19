@@ -291,6 +291,22 @@ const Experience = () => {
 
   const experiences = [
     {
+      company: "Vaistra Technologies Pvt Ltd",
+      role: "Frontend Web Developer (Next.js)",
+      duration: "Feb 2026 - Present",
+      type: "Full-time",
+      description:
+        "Currently working as a Frontend Developer building high-performance user interfaces with Next.js, NextAuth.js, shadcn/ui, and Tailwind CSS. Focus on responsive design, API integration, and scalable code structure.",
+    },
+     {
+      company: "Vaistra Technologies Pvt Ltd",
+      role: "Software Development Intern (Next.js)",
+      duration: "4 Months",
+      type: "Internship",
+      description:
+        "Worked on building fast, scalable web applications using Next.js. Gained hands-on experience in frontend development, API integration, component architecture, and real client project delivery.",
+    },
+    {
       company: "NPG-UNIQUE COMPUTERS",
       role: "Computer Technology Instructor",
       duration: "7 Months",
@@ -306,22 +322,8 @@ const Experience = () => {
       description:
         "Selected for Round 2 in Skillsvarz 0.1 Hackathon. Built a fully responsive restaurant website using React.js, Tailwind CSS, and GSAP animations with animated menu, reservation system, and virtual tour.",
     },
-    {
-      company: "Vaistra Technologies Pvt Ltd",
-      role: "Software Development Intern (Next.js)",
-      duration: "4 Months",
-      type: "Internship",
-      description:
-        "Worked on building fast, scalable web applications using Next.js. Gained hands-on experience in frontend development, API integration, component architecture, and real client project delivery.",
-    },
-    {
-      company: "Vaistra Technologies Pvt Ltd",
-      role: "Frontend Web Developer (Next.js)",
-      duration: "Feb 2026 - Present",
-      type: "Full-time",
-      description:
-        "Currently working as a Frontend Developer building high-performance user interfaces with Next.js, NextAuth.js, shadcn/ui, and Tailwind CSS. Focus on responsive design, API integration, and scalable code structure.",
-    },
+   
+    
   ];
 
   return (
@@ -336,7 +338,7 @@ const Experience = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
-            My <span className="text-cyan-400">Journey</span>
+             <span className="text-cyan-400">Experiences</span>
           </h2>
           <p className="text-gray-400 text-lg max-w-md mx-auto">
             Experiences that shaped my skills and growth

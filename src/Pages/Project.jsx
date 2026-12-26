@@ -154,6 +154,7 @@ import chatApp from "/chatApp.png";
 import class1 from "/class1.png";
 import crud from "/crud-mern.png";
 import muiscwebApp from "/musicweb.png";
+import college from "/college.png";
 gsap.registerPlugin(ScrollTrigger);
 
 const Project = () => {
@@ -224,11 +225,11 @@ const Project = () => {
     },
        {
        id: 7,
-      img: crud,
-      link: "https://frontend-mern-ivory.vercel.app/",
-      title: "Student form make using MERN Stack",
+      img: college,
+      link: "https://smart-college-management-system-six.vercel.app/",
+      title: "College Management System",
       category: "fullstack",
-      tech: ["Next.Js", "Express.Js", "MongoDB"],
+      tech: ["Next.Js", "SpringBoot", "Postgray"],
       featured: false,
       desc: "in this project inside when user create ,delete,getAll and edit student",
     },
